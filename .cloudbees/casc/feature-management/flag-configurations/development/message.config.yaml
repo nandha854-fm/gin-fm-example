@@ -8,6 +8,6 @@ enabled: true
 
 stickinessProperty: rox.distinct_id
 
-defaultValue: Test From CBP
+defaultValue: Test From CBP dec 8 2026
 
 conditions: []
